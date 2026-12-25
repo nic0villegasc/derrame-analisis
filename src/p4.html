@@ -1,0 +1,78 @@
+<style>#cal text{font-size:13.5px;paint-order:stroke;stroke:var(--bg);stroke-width:4px}.big{font-size:clamp(34px,5vw,50px);font-weight:800;line-height:1}
+#m3 .seg{fill:none;stroke:#fff;stroke-width:calc(3px*var(--u,1.6));stroke-linecap:round;opacity:.9}#m3 .on{stroke:#19e0cc;stroke-width:calc(8px*var(--u,1.6));opacity:1}</style>
+<section id="balance">
+<h2>Cuánto salió</h2>
+<p class="lead">La parte cuantificada suma 347.000 m³ de líquido, con 350 a 440 t de manganeso y 320 a 390 t de cobre. Casi todo salió en los episodios 2 y 4.</p>
+<h3 style="margin-top:32px">Cifras por episodio</h3>
+<table class="stack num"><thead><tr><th>Episodio</th><th>Falla informada</th><th>Solución</th><th>Volumen, m³</th><th>Manganeso, t</th><th>Cobre, t</th></tr></thead><tbody>
+<tr><td><a href="#ep1">1. 25 nov</a></td><td>Falla a tierra. Se detienen bombas y neutralización {{sma:13:e}}</td><td>[[PLS]]</td><td>6.500 a 8.500 {{sma:18:e}}</td><td>7 a 9 {{efe:21:e}}</td><td>10 a 13 {{efe:21:e}}</td></tr>
+<tr><td><a href="#ep2">2. 27 nov a 6 dic</a></td><td>Roturas en la entrada y las dos salidas del clarificador {{i12:4:e}}. Falla de dos bombas {{sma:24:e}}</td><td>[[Neutralizada]]</td><td>256.300 {{k:v2}}</td><td>270 a 300 {{k:mn2}}</td><td>118 a 137 {{k:cu2}}</td></tr>
+<tr><td><a href="#ep3">3. 7 a 18 dic</a></td><td>Nueve eventos: filtraciones, reboses y una falla a tierra {{bal:12:e}}</td><td>Neutralizada</td><td>6.000 {{k:v3}}</td><td></td><td></td></tr>
+<tr><td><a href="#ep4">4. 19 y 20 dic</a></td><td>Falla de la bomba de cal {{mut:7,13:e}}</td><td>PLS y 9 % de neutralizada</td><td>78.000 {{k:v4}}</td><td>77 a 125 {{k:mn4}}</td><td>188 a 236 {{k:cu4}}</td></tr>
+<tr class="tot"><td>Suma cuantificada</td><td></td><td></td><td>347.000</td><td>354 a 435</td><td>316 a 387</td></tr><tr><td>Referencia</td><td></td><td></td><td>18.000, máximo previsto en el plan {{k:plan}}</td><td>10, carga del río en 26 días {{k:refmn}}</td><td>5, carga del río en 26 días {{k:refcu}}</td></tr></tbody></table>
+<ul class="pl"><li>Falta la <a href="#n26">descarga del 26 de noviembre</a>. Ningún informe da su volumen. Nuestra estimación es 6 a 18 t de manganeso {{k:n26}}.</li>
+<li>El 20 de diciembre el laboratorio informó 2 a 3 veces más manganeso total que disuelto {{m20:9,10:m}}. Por eso el rango del episodio 4 es amplio.</li></ul>
+<h3>De dónde sale el volumen</h3>
+<p>Nadie midió la descarga con un caudalímetro. La empresa la calculó por balance: lo que entró a la planta menos lo que salió por los otros destinos. Declara errores de cierre de hasta 25 % {{bal:4:e}}.</p>
+<figure><h4>La descarga creció cuando bajó el caudal del clarificador al embalse</h4>
+<p class="sb">Destino diario de las soluciones, caudal del [[clarificador]] a la [[Romana]] y volumen de las piscinas. 24 de noviembre a 21 de diciembre.</p>
+<div class="ro" id="bho" aria-live="polite"></div>
+<svg id="bh" class="ch" style="height:660px" tabindex="0" role="img" aria-label="Tres gráficos con el mismo eje de tiempo. La descarga al río llega a 648 L/s el 5 de diciembre mientras el caudal del clarificador a la Romana baja de 347 a 64 L/s. Las piscinas se mantienen entre 88 y 98 % de su capacidad. Flechas izquierda y derecha cambian la hora."></svg>
+<p class="src">Destinos: medias de 14:00 a 14:00 {{bal:16,17:e}} {{m21:8:e}}. Caudal a la Romana y volumen: registro horario {{balx::m}}. Entre el 29 de noviembre y el 4 de diciembre la descarga usa un caudal interpolado {{balx::e}}. Los valores del 27 al 29 de noviembre están dentro del error de cierre {{bal:4,12:e}}.</p>
+<details class="dt" data-t="bal"><summary>Ver datos</summary></details></figure>
+<p>Método de la empresa: descarga = alimentación del reactor − caudal a la Romana − agua de la pulpa a Las Tórtolas {{bal:4:e}}.</p>
+
+<figure><h4>El drenaje modelado del botadero llegó a 1.606 L/s, casi el doble del máximo de 2022 a 2024</h4><p class="sb">Caudal medio diario, L/s. Septiembre de 2026 a febrero de 2027. La banda del pronóstico va de P10 a P90: deja fuera el 10 % más bajo y el 10 % más alto de los resultados.</p>
+<svg id="dren" class="ch" style="height:344px;cursor:auto" role="img" aria-label="El drenaje modelado sube de 455 L/s en septiembre a 1.606 L/s el 14 de diciembre de 2026 y baja a 1.128 L/s el 27 de febrero de 2027. Los máximos registrados fueron 622 L/s en 2022, 865 en 2023 y 777 en 2024, entre septiembre y diciembre"></svg>
+<p class="src">Modelo de la consultora WSP para la empresa, planilla del 21 de diciembre {{wspx::e}}. No hay medición directa del efluente. La consultora califica sus resultados como referenciales {{wsp:19:e}}.</p>
+<details class="dt" data-t="dren"><summary>Ver datos</summary></details></figure>
+<p>El riego con refino pasó de unos 450 L/s, promedio de los dos años anteriores, a unos 730. WSP atribuye a ese aumento la principal diferencia entre sus pronósticos {{wsp:23:e}}. El del 16 de noviembre daba un máximo de 860 L/s y el del 12 de diciembre, 1.463 {{wsp:18,22:e}}.</p>
+
+<h3>De dónde sale la carga de metal</h3>
+<p>La carga es la cantidad de metal. Se obtiene al multiplicar el volumen por la concentración de la muestra de ese día.</p>
+<figure><h4>En el episodio 2, los mayores aportes de manganeso fueron del 3 al 6 de diciembre</h4><p class="sb">Carga diaria estimada, t/d. Periodos de 24 h que terminan a las 14:00.</p>
+<div class="scroll"><table class="num" style="min-width:560px"><thead><tr><th>Fecha</th><th>Descarga, L/s</th><th>Manganeso, mg/L</th><th>Manganeso, t/d</th><th>Cobre, mg/L</th><th>Cobre, t/d</th></tr></thead><tbody>
+<tr><td>3 dic</td><td>384</td><td>1.381</td><td><b>45,8</b></td><td>602</td><td><b>20,0</b></td></tr><tr><td>4 dic</td><td>596</td><td>936</td><td><b>48,2</b></td><td>660</td><td><b>34,0</b></td></tr><tr><td>5 dic</td><td>648</td><td>977</td><td><b>54,7</b></td><td>338</td><td><b>18,9</b></td></tr><tr><td>6 dic</td><td>584</td><td>1.262</td><td><b>63,7</b></td><td>428</td><td><b>21,6</b></td></tr><tr><td>7 dic</td><td>39</td><td>882</td><td><b>3,0</b></td><td>647</td><td><b>2,2</b></td></tr></tbody></table></div>
+<p class="src">Descarga {{bal:17:e}}. Concentración total, una muestra por día {{lab::m}}. Carga {{k:md}}.</p></figure>
+
+<h3>Comparación con una estimación independiente</h3>
+<p>G. A. Olivares publicó un balance abierto con datos de la DGA, sin revisión de pares {{oli::x}}.</p>
+<figure style="margin-top:0"><h4>La carga en la fuente coincide con la parte alta del rango en el río</h4><p class="sb">Manganeso, t, del 2 al 21 de diciembre.</p>
+<svg id="cmpq" style="height:120px" role="img" aria-label="Fuente: 293 a 340 toneladas. Río en Los Almendros: 165 a 320 toneladas"></svg>
+<p class="src">Fuente: esta página {{k:src}}. Río: Olivares, conductividad y caudal de la DGA {{oli::x}}. Para todo el evento, Olivares estima 240 a 420 t y 300.000 a 450.000 m³ {{oli::x}}.</p></figure>
+<details class="dt"><summary>Ver sensibilidad de la estimación en el río</summary>
+<div class="two" style="align-items:center;margin-top:12px"><div><svg id="cal" height="370" role="img" aria-label="Manganeso disuelto contra exceso de conductividad en Los Almendros, con la recta de calibración"></svg></div><div>
+<p>Modelo: Mn = k · (CE − 250 µS/cm). La carga es la integral de Q · Mn, del 2 al 21 de diciembre.</p>
+<label for="k">k = <output id="ko" style="font-weight:800"></output> mg/L por µS/cm</label><input type="range" id="k" min="0.01" max="0.07" step="0.001" value="0.032">
+<div class="big" id="kt"></div><p style="margin-top:8px">de manganeso en Los Almendros {{k:kt}}. Olivares usa k entre 0,022 y 0,042 {{oli::x}}.</p>
+<p class="src">Llenos: muestras de la calibración original. Vacíos: muestras posteriores {{csv::m}}. El 19 de diciembre a las 10:44 la sonda del laboratorio midió 2.880 µS/cm {{mut:9,10,11:m}}. La estación de la DGA registró 1.726 {{oli::m}}. Con la sonda k = 0,033 y con la DGA k = 0,059.</p></div></div></details>
+</section>
+
+<section id="rio">
+<h2>Qué llegó al río</h2>
+<p class="lead">Dos señales se miden cada hora. La conductividad sube cuando hay más sales y metales disueltos. El pH indica acidez: 7 es neutro y cada punto menos es diez veces más ácido. El manganeso se mide en muestras de laboratorio.</p>
+<figure><h4>El manganeso subió en cada episodio</h4>
+<p class="sb">Referencia antes del evento en San Enrique: 178 µS/cm, pH 7,6 y 0,36 mg/L de manganeso {{k:prev}}. Conductividad y pH en Los Almendros, manganeso en Los Almendros y en la toma San Enrique. Franjas: los cuatro episodios.</p>
+<div class="ro" id="rvo" aria-live="polite"></div>
+<svg id="rv" class="ch" style="height:640px" tabindex="0" role="img" aria-label="Tres gráficos con el mismo eje de tiempo. La conductividad sube a 1.401 µS/cm el 6 de diciembre y a 1.894 el 19. El pH baja a 4,43 el 5 de diciembre y a 4,23 el 19. El manganeso llega a 94,1 mg/L en Los Almendros el 19 de diciembre. Flechas izquierda y derecha cambian la hora."></svg>
+<p class="src">Conductividad (máximo horario) y pH (mínimo horario): DGA, datos provisorios desde el 2 de diciembre {{oli::m}}. San Enrique: máximo diario {{gob:7:m}}. Muestras en Los Almendros: llenas del 9 al 23 {{csv::m}}, vacías del 3 al 6 {{oli::p}}.</p>
+<details class="dt" data-t="rv"><summary>Ver datos por día</summary></details></figure>
+<ul class="pl">
+<li>Entre pulsos el manganeso siguió entre 1,8 y 6 mg/L {{csv::m}}. Olivares lo atribuye a metal depositado en el lecho {{oli::x}}. La empresa también menciona material remanente en el cauce {{r3375::e}}.</li>
+<li>Antes del evento, el 23 de noviembre, había 0,114 mg/L disueltos en San Enrique {{r3375:2:m}}.</li></ul>
+
+<figure style="margin-top:44px"><h4>Tres días después de la descarga, casi todo el río tenía entre 1 y 6 mg/L de manganeso</h4>
+<p class="sb">Manganeso y cobre totales (mg/L, escala logarítmica) y pH en ocho puntos de muestreo, por la mañana. La descarga terminó el 20 a las 23:51 {{m23:13:e}}. VTO, VT1 y VT4 están cerca de la mina, PMS es Paso Marchant, AYL queda antes de Yerba Loca, LA es Los Almendros y PSE, San Enrique.</p>
+<div class="ctl" id="pfd"><button class="b" aria-pressed="true">19 dic</button><button class="b" aria-pressed="false">20 dic</button><button class="b" aria-pressed="false">21 dic</button><button class="b" aria-pressed="false">22 dic</button><button class="b" aria-pressed="false">23 dic</button></div>
+<svg id="pfl" class="ch" style="height:472px;cursor:auto" role="img" aria-label=""></svg>
+<p class="src">Laboratorio acreditado {{mut:9,10,11:m}} {{m20:9,10:m}} {{m21:9,10:m}} {{m22:10,11:m}} {{m23:10,11:m}}. Símbolo vacío: estero Yerba Loca, sin aporte de la descarga. Límite de riego {{gob:7,8:n}}. Distancia sobre el cauce {{k:dist}}. La razón manganeso/cobre estuvo entre 0,51 y 0,66 del 19 al 21 {{k:rat}}. El 23, el primer punto recibió la filtración de ese día.</p>
+<details class="dt" data-t="pfl"><summary>Ver datos de laboratorio</summary><p class="src">Concentraciones en mg/L. La coordenada informada para LA queda en la unión con el río Molina, 5 km aguas arriba de la estación DGA Los Almendros.</p></details></figure>
+<p>El 21 de diciembre, sin descarga, el manganeso era entre 13 y 45 veces menor que el día anterior {{k:fall}}. El pH seguía entre 4,2 y 4,7 hasta Los Almendros {{m21:9,10:m}}.</p>
+<p>El 23 de diciembre Los Almendros tenía 2,3 mg/L y pH 6,4 {{m23:10:m}}. En noviembre, antes del evento, tenía 0,5 a 0,9 mg/L y pH 6,8 a 7,4 {{etf::m}}.</p>
+<p>La fuente explica 81 % del manganeso que llevaba el río la mañana del 19: 702 de 867 g/s {{k:f81}}. El caudal de la fuente es estimado y las muestras no son de la misma masa de agua.</p>
+
+<figure style="margin-top:44px"><h4>El pulso del 19 de diciembre llegó al mar el 21, según el modelo</h4>
+<p class="sb">Modelo de Olivares. Tramo destacado: aumento de manganeso sobre la mitad del máximo local. Números: máximo modelado, mg/L.</p>
+<div class="ctl"><button class="b" id="ppl">Reproducir</button><label for="pt" style="flex:1 1 220px"><span id="pto" style="font-weight:800"></span><input type="range" id="pt" min="0" max="92" step="0.5" value="22"></label></div>
+<svg class="map" id="m3" viewBox="0 0 1182 547" role="img" aria-label="Avance modelado del pulso del 19 de diciembre desde Los Almendros hasta el mar"><image href="img/lower.jpg" width="1182" height="547"/><g id="m3r"></g><g id="m3p"></g><path d="M40 505v10h45v-10" fill="none" stroke="#fff" stroke-width="5"/><path d="M40 505v10h45v-10" fill="none" stroke="#10211f" stroke-width="2"/><text x="40" y="496">5 km</text></svg><p class="src">Estimación, no medición {{oli::x}}. Imagen Sentinel-2 y trazado de OpenStreetMap.</p></figure>
+</section>
