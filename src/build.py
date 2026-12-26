@@ -191,6 +191,7 @@ print('calculos sin usar:',set(CALC)-used); t=t.replace('<script id="dat"',html_
 t=t.replace('{{GLOSARIO}}',''.join(f'<dt>{k}</dt><dd>{v[1]}</dd>' for k,v in sorted(TERMS.items(),key=lambda q:q[0].lower().replace('µ','mu'))))
 fu=''.join(f'<li id="f{n}"><b>F{n}</b><span>'+(f'<a href="{SRC[k][0]}" target="_blank" rel="noopener">{html.escape(SRC[k][1])}</a>' if SRC[k][0] else html.escape(SRC[k][1]))+f'. {SRC[k][2]}</span></li>' for k,n in num.items())
 t=t.replace('{{FUENTES}}',fu).replace('__DATA__',open('data.json',encoding='utf8').read())
+k=t.index('<script id="dat"'); t=re.sub(r'(</span>|[^\s>])(<a class="r")','\\1\u2060\\2',t[:k])+t[k:]
 open('../index.html','w',encoding='utf8').write(t)
 print(len(t),'unused:',set(SRC)-set(num))
 v=re.sub(r'<(script|style)[\s\S]*?</\1>','',t); v=html.unescape(re.sub(r'<[^>]+>',' ',v))

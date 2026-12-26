@@ -22,6 +22,7 @@ Para saber si el agua se puede usar, consulte la [información oficial](https://
 
 - `index.html`: la página.
 - `img/`: imágenes satelitales.
+- `fonts/`: tipografía Overpass, con licencia [OFL](fonts/OFL.txt). Se ajustó su altura de línea.
 - `src/`: partes de la página, datos y programas que la arman.
 
 ## Cómo actualizar

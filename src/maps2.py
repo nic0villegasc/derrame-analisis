@@ -34,7 +34,7 @@ plan=(f'<path class="w" d="{DOL}"/><path class="w s" d="M804 146L710 199L647 260
 +N('cut',f'<path class="sh wal" d="{poly("Muro cutoff",1)}"/>'+L(574,314,'Muro Cut Off'))
 +N('emb',L(560,33,'Al Embalse Los Bronces'))+N('tor',L(8,380,'A Las Tórtolas'))+N('per',L(724,520,'Al tranque','start','Pérez Caldera'))
 +N('mac',L(1034,438,'Canal Los Machos','end'))+N('dol',L(8,34,'Estero Dolores'))+N('rio',f'<path class="hit" d="M346 412{RIO}"/>'+L(340,470,'Río San Francisco','end'))+N('san',L(340,548,'Toma San Enrique','end'))
-+X('bom',314,102)+X('cal',303,268)+X('canaleta',364,284)+X('tubo',530,190)+X('cono',404,334)+X('str',150,346)+X('mac',800,408))
++X('bom',320,148)+X('cal',318,274)+X('canaleta',364,284)+X('tubo',530,190)+X('cono',404,334)+X('str',262,346)+X('mac',640,437))
 PLAN=f'<svg class="plan" viewBox="0 0 1040 570" role="img" aria-label="Plano de la planta con el botadero, las piscinas, la planta de cátodos, las bombas, el reactor, el clarificador, el muro Cut Off y el río">{plan}</svg>'
 # ---------- mapa de instalaciones
 pit="M480 370L470 340L484 306L498 278L520 258L545 238L576 227L600 233L612 252L606 288L634 312L640 345L630 378L612 402L598 428L572 443L546 430L520 412L502 414L492 392z"
@@ -58,8 +58,8 @@ fac=(f'<image href="img/site.jpg" width="900" height="823"/><g class="base">{W(p
 +Q(elb,NE,'ne')+Q('M240 508L150 512L10 500',GY,'ne')+Q(MAC,LI,'li')+Q(RI,RO,'ro')+Q('M356 363L330 392L306 422L261.2 443.6L243 462L233 490L236 512',RO,'ro')
 +f'<g class="ly" data-k="li"><circle cx="448.5" cy="474.3" r="6"/></g>'
 +'<rect class="bx" x="226" y="484" width="72" height="50"/>'
-+K('',T(560,322,'Rajo','my'))+K('ac li',T(392,452,'Botadero','my'))+K('ne',T2(524,349,'Embalse','Los Bronces'))+K('li',T2(462,474,'Canal','Los Machos'))
-+K('ac',T2(250,720,'Tranque','Pérez Caldera'))+K('ac ne li ro',T2(218,472,'Planta y','piscinas','end'))+K('li ro',T2(250,600,'Río San','Francisco'))
++K('',T(560,322,'Rajo','my'))+K('ac li',T(392,452,'Botadero','my'))+K('ne',T2(524,349,'Embalse','Los Bronces'))+K('li','<circle class="cm_" cx="448.5" cy="474.3" r="8"/>'+T2(470,482,'Canal','Los Machos'))
++K('ac',T2(250,702,'Tranque','Pérez Caldera'))+K('ac ne li ro',T2(218,472,'Planta y','piscinas','end'))+K('li ro',T2(250,600,'Río San','Francisco'))
 +K('',T(246,318,'Estero El Plomo','o','end'))+K('ro',T(372,300,'Estero Dolores','o','start'))+K('ne',T(30,488,'A Las Tórtolas','o','start'))+K('',T(700,430,'Mina Andina,','o')+T(700,446,'de Codelco','o'))
 +'<g class="o"><path d="M40 736v9h122v-9" fill="none" stroke="#fff" stroke-width="7"/><path d="M40 736v9h122v-9" fill="none" stroke="#10211f" stroke-width="3"/>'+T(101,728,'2 km')+'</g>')
 CAP=[('no','Nombres','','','Estos son los nombres que usa el resto de la página. El recuadro amplía la planta.'),
@@ -82,7 +82,7 @@ ST=[('Sin deshielo','dp ps sr rd','bot pis cat bom','','','','','20 %','<b>Sin d
 ('19 dic','dp ps sr rd melt pw wr pc pi eb','bot pis cat bom rea cla imp cut rio per tor mac emb','cal str mac','rn nc cs cy by','eb','pi eb','94 y 97 %','<b>Sin cal no hay tratamiento.</b> El PLS llena el muro Cut Off y seis diques, y llega al río {{mut:7,13:e}}. Es el mismo camino del 25 de noviembre, durante 48 horas.',['Bomba que lleva cal al reactor, con el impulsor dañado','Tubería a Las Tórtolas, obstruida','Canal Los Machos, obstruido'])]
 FLU=('<figure id="flu"><h4>Por dónde circuló el líquido</h4>'
 '<div class="ctl" id="pfb" role="group" aria-label="Momento">'+''.join(f'<button class="b" data-fl="{f}" data-no="{n}" data-x="{x}" data-st="{st}" data-ac="{ac}" data-lo="{lo}" data-nv="{nv}" aria-pressed="{"true" if i==0 else "false"}">{t}</button>' for i,(t,f,n,x,st,ac,lo,nv,_,_f) in enumerate(ST))+'</div>'
-'<div class="cap" id="pfc" aria-live="polite">'+''.join(f'<div{" class=on" if i==0 else ""}><p>{s[8]}</p>'+('<ol class="fa_">'+''.join(f'<li>{q}</li>' for q in s[9])+'</ol>' if s[9] else '')+'</div>' for i,s in enumerate(ST))+'</div>'
+'<div class="cap" id="pfc" aria-live="polite">'+''.join(f'<div{" class=on" if i==0 else ""}><p>{s[8]}</p>'+('<ol class="fa_">'+''.join(f'<li><span>{q}</span></li>' for q in s[9])+'</ol>' if s[9] else '')+'</div>' for i,s in enumerate(ST))+'</div>'
 '<div class="flu" data-plan></div>'
 '<div class="key"><span style="--c:var(--ac)">Ácido</span><span style="--c:var(--ne)">Tratado con cal</span><span style="--c:var(--li)">Deshielo</span><span style="--c:var(--gr)">Yeso</span><span class="ks">Detenido o casi detenido</span><span class="kx">Falla</span></div>'
 '<p class="src">Flujos: cargos {{sma:3,4:a}} y balance de la empresa {{bal:16,17:e}}. Fallas: {{i12:3,4,5:e}} {{mut:7,13:e}}. Nivel de las piscinas: {{balx::m}} {{i12:27:e}}. Dibujado sobre el mapa digital de la empresa {{i12:2:e}}, con los equipos más separados que en la realidad y tuberías esquemáticas.</p></figure>')
@@ -129,7 +129,7 @@ CUE+=(tx(mina[0]-14,mina[1]-12,'Mina Los Bronces','end','o')+tx(mina[0]-14,mina[
 +tx(pse[0]-8,pse[1]-26,'Toma San Enrique','end','o')
 +tx(rin[0]-34,rin[1]-10,'Mapocho en Rinconada','end','o','26,6 m³/s')+tx(rin[0]-54,rin[1]+20,'26,6','end','p')
 +tx(cab[0],cab[1]-92,'Maipo en Cabimbao','middle','o','200 m³/s')+tx(cab[0],cab[1]+22,'200','middle','p')
-+tx(985,770,'Río Maipo','start','o')+tx(960,790,'Maipo','start','p')+tx(1000,470,'Santiago','middle')+tx(mar[0]+16,mar[1]-34,'Mar','start')
++tx(985,770,'Río Maipo','start','o')+tx(960,790,'Maipo','start','p')+tx(1000,470,'Santiago','middle','o')+tx(1052,474,'Santiago','middle','p')+tx(mar[0]+16,mar[1]-34,'Mar','start')
 +tx(1488,yl[0][1]-14,'Yerba Loca','end','o')+tx(1488,mo[len(mo)//2][1]-14,'Río Molina','end','o')
 +'<g><path d="M480 890v10h206v-10" fill="none" stroke="#fff" stroke-width="8"/><path d="M480 890v10h206v-10" fill="none" stroke="#10211f" stroke-width="3.5"/>'+tx(583,876,'20 km','middle')+'</g>')
 tor=CX(*B(338221,6332699))
