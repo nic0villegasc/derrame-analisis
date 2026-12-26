@@ -2,14 +2,14 @@
 #m3 .seg{fill:none;stroke:#fff;stroke-width:calc(3px*var(--u,1.6));stroke-linecap:round;opacity:.9}#m3 .on{stroke:#19e0cc;stroke-width:calc(8px*var(--u,1.6));opacity:1}</style>
 <section id="balance">
 <h2>Cuánto salió</h2>
-<p class="lead">La parte cuantificada suma 347.000 m³ de líquido, con 350 a 440 t de manganeso y 320 a 390 t de cobre. Casi todo salió en los episodios 2 y 4.</p>
+<p class="lead">La parte cuantificada suma cerca de 348.000 m³ de líquido, con 350 a 440 t de manganeso y 320 a 390 t de cobre. Casi todo salió en los episodios 2 y 4.</p>
 <h3 style="margin-top:32px">Cifras por episodio</h3>
 <table class="stack num"><thead><tr><th>Episodio</th><th>Falla informada</th><th>Solución</th><th>Volumen, m³</th><th>Manganeso, t</th><th>Cobre, t</th></tr></thead><tbody>
 <tr><td><a href="#ep1">1. 25 nov</a></td><td>Falla a tierra. Se detienen bombas y neutralización {{sma:13:e}}</td><td>[[PLS]]</td><td>6.500 a 8.500 {{sma:18:e}}</td><td>7 a 9 {{efe:21:e}}</td><td>10 a 13 {{efe:21:e}}</td></tr>
 <tr><td><a href="#ep2">2. 27 nov a 6 dic</a></td><td>Roturas en la entrada y las dos salidas del clarificador {{i12:4:e}}. Falla de dos bombas {{sma:24:e}}</td><td>[[Neutralizada]]</td><td>256.300 {{k:v2}}</td><td>270 a 300 {{k:mn2}}</td><td>118 a 137 {{k:cu2}}</td></tr>
 <tr><td><a href="#ep3">3. 7 a 18 dic</a></td><td>Nueve eventos: filtraciones, reboses y una falla a tierra {{bal:12:e}}</td><td>Neutralizada</td><td>6.000 {{k:v3}}</td><td></td><td></td></tr>
 <tr><td><a href="#ep4">4. 19 y 20 dic</a></td><td>Falla de la bomba de cal {{mut:7,13:e}}</td><td>PLS y 9 % de neutralizada</td><td>78.000 {{k:v4}}</td><td>77 a 125 {{k:mn4}}</td><td>188 a 236 {{k:cu4}}</td></tr>
-<tr class="tot"><td>Suma cuantificada</td><td></td><td></td><td>347.000</td><td>354 a 435</td><td>316 a 387</td></tr><tr><td>Referencia</td><td></td><td></td><td>18.000, máximo previsto en el plan {{k:plan}}</td><td>10, carga del río en 26 días {{k:refmn}}</td><td>5, carga del río en 26 días {{k:refcu}}</td></tr></tbody></table>
+<tr class="tot"><td>Suma cuantificada</td><td></td><td></td><td>347.000 a 349.000 {{k:vT}}</td><td>354 a 435</td><td>316 a 387</td></tr><tr><td>Referencia</td><td></td><td></td><td>18.000, máximo previsto en el plan {{k:plan}}</td><td>10, carga del río en 26 días {{k:refmn}}</td><td>5, carga del río en 26 días {{k:refcu}}</td></tr></tbody></table>
 <ul class="pl"><li>Falta la <a href="#n26">descarga del 26 de noviembre</a>. Ningún informe da su volumen. Nuestra estimación es 6 a 18 t de manganeso {{k:n26}}.</li>
 <li>El 20 de diciembre el laboratorio informó 2 a 3 veces más manganeso total que disuelto {{m20:9,10:m}}. Por eso el rango del episodio 4 es amplio.</li></ul>
 <h3>De dónde sale el volumen</h3>
@@ -45,7 +45,7 @@
 <p>Modelo: Mn = k · (CE − 250 µS/cm). La carga es la integral de Q · Mn, del 2 al 21 de diciembre.</p>
 <label for="k">k = <output id="ko" style="font-weight:800"></output> mg/L por µS/cm</label><input type="range" id="k" min="0.01" max="0.07" step="0.001" value="0.032">
 <div class="big" id="kt"></div><p style="margin-top:8px">de manganeso en Los Almendros {{k:kt}}. Olivares usa k entre 0,022 y 0,042 {{oli::x}}.</p>
-<p class="src">Llenos: muestras de la calibración original. Vacíos: muestras posteriores {{csv::m}}. El 19 de diciembre a las 10:44 la sonda del laboratorio midió 2.880 µS/cm {{mut:9,10,11:m}}. La estación de la DGA registró 1.726 {{oli::m}}. Con la sonda k = 0,033 y con la DGA k = 0,059.</p></div></div></details>
+<p class="src">Llenos: muestras de la calibración original. Vacíos: muestras posteriores {{csv::m}}. El 19 de diciembre a las 10:44 la sonda del laboratorio midió 2.880 µS/cm {{mut::m}}. La estación de la DGA registró 1.726 {{oli::m}}. Con la sonda k = 0,033 y con la DGA k = 0,059.</p></div></div></details>
 </section>
 
 <section id="rio">
