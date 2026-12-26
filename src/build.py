@@ -35,7 +35,16 @@ SRC={
 'r6h':('https://snifa.sma.gob.cl/Sancionatorio/Ficha/4797','Anglo American Sur. Reporte de las 23:00 del 13 de diciembre','Reporte de cada 6 horas a la SMA.'),
 'a12':('https://snifa.sma.gob.cl/Sancionatorio/Ficha/4797','Anglo American Sur. Anexo 12 a, respuesta al requerimiento 12','Diciembre de 2026.'),
 'met':('https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536','Anglo American Sur. Reporte meteorológico del 19 de diciembre, 17:30','2 páginas. Archivo: 191226_1730.pdf.'),
-'gob':('https://www.gob.cl/reportemapocho/','Gobierno de Chile. Reporte Mapocho','25 de diciembre de 2026, 13 páginas. La página se actualiza a diario. Se cita la copia PDF del 25.'),
+'gob':('https://www.gob.cl/reportemapocho/','Gobierno de Chile. Reporte Mapocho','Copia en PDF del 25 de diciembre de 2026, 13 páginas. La página se actualiza a diario.'),
+'g26':('https://www.gob.cl/reportemapocho/','Gobierno de Chile. Reporte Mapocho, 26 de diciembre','La página se actualiza a diario. Se leyó el 26 de diciembre de 2026.'),
+'v24':('https://www.youtube.com/watch?v=zm6C4p6Rgs4','Gobierno de Chile. Vocería de emergencia, 24 de diciembre','Video de 42 minutos. Se leyó la transcripción automática. Se cita el minuto.'),
+'v25':('https://www.youtube.com/watch?v=TmI2OAChhLA','Gobierno de Chile. Vocería de emergencia, 25 de diciembre','Video de 34 minutos. Se leyó la transcripción automática. Se cita el minuto.'),
+'d26':('https://www.df.cl/empresas/mineria/sma-pide-extender-paralizacion-de-los-bronces-mientras-gobierno-reabre-las','Diario Financiero. Resumen de la vocería de emergencia del 26 de diciembre','26 de diciembre de 2026.'),
+'coo':('https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-solicito-renovar-paralizacion-de-los-bronces-por-hasta-30-dias/2026-12-26/093832.html','Cooperativa. La SMA pide renovar la detención de Los Bronces','26 de diciembre de 2026.'),
+'bb5':('https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/mas-y-responsabilidad-de-anglo-american-vamos-a-exigirle-reparacion-hasta-las-ultimas-consecuencias.shtml','BioBioChile. Apertura de las bocatomas','25 de diciembre de 2026.'),
+'acl':('https://snifa.sma.gob.cl/General/Descargar/2070700009420','SMA. Rechaza la solicitud de aclaración de la Res. Ex. N°3473','23 de diciembre de 2026, 10 páginas.'),
+'c24':('https://snifa.sma.gob.cl/General/Descargar/2071300009426','Anglo American Sur. Carta que complementa la del 21 de diciembre','24 de diciembre de 2026, 8 páginas. Datos al 23 de diciembre.'),
+'r09':('https://snifa.sma.gob.cl/General/Descargar/2073300009422','SMA. Res. Ex. N°3509, Aguas Cordillera como parte interesada','23 de diciembre de 2026, 7 páginas. Resume la solicitud de la sanitaria, del 16 de diciembre.'),
 'res':('https://snifa.sma.gob.cl/General/Descargar/2061200101770','SMA. Medidas provisionales, Res. Ex. N°3473','19 de diciembre de 2026.'),
 'sng':('https://www.sernageomin.cl/con-equipos-permanentes-en-los-bronces-ministerio-de-mineria-y-sernageomin-dan-plazo-hasta-el-22-de-diciembre-para-cumplir-medidas/','Sernageomin. Resumen de fiscalizaciones y exigencias','19 de diciembre de 2026.'),
 'cap':('https://snifa.sma.gob.cl/General/Descargar/2071100009409','Anglo American Sur. Carta a la SMA sobre capacidad de almacenamiento','21 de diciembre de 2026.'),
@@ -69,7 +78,7 @@ def chip(m):
     if s in('FUENTES','GLOSARIO','SCENE'): return m.group(0)
     if s[0]=='#': return 'F%d'%no(s[1:])
     f,pg,k=s.split(':'); n=no(f); lbl=pg.replace(',',', ')
-    return f'<a class="r" href="#f{n}" data-k="{KN[k]}" data-p="{lbl}" aria-label="Fuente {n}, {KN[k].lower()}{", página "+lbl if pg else ""}">[{n}]</a>'
+    return f'<a class="r" href="#f{n}" data-k="{KN[k]}" data-p="{lbl}" aria-label="Fuente {n}, {KN[k].lower()}{(", minuto "+pg[4:] if pg.startswith("min") else ", página "+lbl) if pg else ""}">[{n}]</a>'
 # Términos: patrón, definición y alcance. a: cada sección y episodio. s: cada sección. p: una vez en la página
 TERMS={
 'PLS':(r'PLS','Líquido ácido que escurre del botadero, con cobre, manganeso y otros metales disueltos. La sigla viene de pregnant leach solution.','a'),
