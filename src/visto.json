@@ -94,7 +94,9 @@
  "tribunal": {
   "S-87-2026": [
    "409600",
-   "445537"
+   "445537",
+   "409603",
+   "445103"
   ],
   "D-100-2026": [
    "445471",
@@ -103,8 +105,8 @@
  },
  "tribunal_sin_leer": {
   "S-87-2026": [
-   "409603, tercero, 26 de diciembre",
-   "445103, autorización inicial, 21 de diciembre"
+   "anexos de la solicitud de la SMA, 409600: el expediente no los incluye",
+   "anexos de Lo Barnechea, 409603, fojas 74 a 95"
   ],
   "D-100-2026": [
    "escritos de las partes del 21 al 24 de diciembre"
