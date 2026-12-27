@@ -35,7 +35,23 @@ SRC={
 'r6h':('https://snifa.sma.gob.cl/Sancionatorio/Ficha/4797','Anglo American Sur. Reporte de las 23:00 del 13 de diciembre','Reporte de cada 6 horas a la SMA.'),
 'a12':('https://snifa.sma.gob.cl/Sancionatorio/Ficha/4797','Anglo American Sur. Anexo 12 a, respuesta al requerimiento 12','Diciembre de 2026.'),
 'met':('https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536','Anglo American Sur. Reporte meteorológico del 19 de diciembre, 17:30','2 páginas. Archivo: 191226_1730.pdf.'),
-'gob':('https://www.gob.cl/reportemapocho/','Gobierno de Chile. Reporte Mapocho','25 de diciembre de 2026, 13 páginas. La página se actualiza a diario. Se cita la copia PDF del 25.'),
+'gob':('https://www.gob.cl/reportemapocho/','Gobierno de Chile. Reporte Mapocho','Copia en PDF del 25 de diciembre de 2026, 13 páginas. La página se actualiza a diario.'),
+'g26':('https://www.gob.cl/reportemapocho/','Gobierno de Chile. Reporte Mapocho, 26 de diciembre','La página se actualiza a diario. Se leyó el 26 de diciembre de 2026.'),
+'v24':('https://www.youtube.com/watch?v=zm6C4p6Rgs4','Gobierno de Chile. Vocería de emergencia, 24 de diciembre','Video de 42 minutos. Se leyó la transcripción automática. Se cita el minuto.'),
+'v25':('https://www.youtube.com/watch?v=TmI2OAChhLA','Gobierno de Chile. Vocería de emergencia, 25 de diciembre','Video de 34 minutos. Se leyó la transcripción automática. Se cita el minuto.'),
+'v26':('https://www.youtube.com/watch?v=ZDoZjL7_Hf0','Gobierno de Chile. Vocería de emergencia, 26 de diciembre','Video de 50 minutos. Se leyó la transcripción automática. Se cita el minuto.'),
+'cer':('https://causas.tribunalambiental.cl/causas/401120/ver','Segundo Tribunal Ambiental. Certificado que autoriza extender la detención, Rol S-87-2026','26 de diciembre de 2026, 1 página, foja 106 del expediente.'),
+'aut':('https://causas.tribunalambiental.cl/causas/401120/ver','Segundo Tribunal Ambiental. Autoriza la detención por 10 días, Rol S-87-2026','21 de diciembre de 2026, 7 páginas, fojas 34 a 40 del expediente.'),
+'lob':('https://causas.tribunalambiental.cl/causas/401120/ver','Municipalidad de Lo Barnechea. Solicitud para participar en la causa, Rol S-87-2026','26 de diciembre de 2026, 10 páginas, fojas 96 a 105 del expediente. No se leyeron sus anexos.'),
+'ren':('https://causas.tribunalambiental.cl/causas/401120/ver','SMA. Solicitud para renovar la detención, Rol S-87-2026','26 de diciembre de 2026, 15 páginas, fojas 41 a 55 del expediente. No se leyeron sus anexos.'),
+'cau':('https://causas.tribunalambiental.cl/causas/401146/ver','Segundo Tribunal Ambiental. Medidas cautelares, Rol D-100-2026','24 de diciembre de 2026, 8 páginas, fojas 3170 a 3177 del expediente.'),
+'dda':('https://causas.tribunalambiental.cl/causas/401146/ver','Segundo Tribunal Ambiental. Admite la demanda del Estado, Rol D-100-2026','24 de diciembre de 2026, 3 páginas, fojas 4149 a 4151 del expediente.'),
+'an6':('https://chile.angloamerican.com/es-es/medios/noticias/pr-2026/2026-12-26','Anglo American. Estabilidad física del tranque Pérez Caldera','26 de diciembre de 2026. Datos al 25 de diciembre.'),
+'an7':('https://chile.angloamerican.com/es-es/medios/noticias/pr-2026/2026-12-26a','Anglo American. Coordinación con el gobierno','26 de diciembre de 2026, segundo comunicado del día.'),
+'elm':('https://www.elmostrador.cl/noticias/pais/2026/12/26/ministro-mas-llega-a-tranque-perez-caldera-y-militares-instalaran-puesto-de-mando-en-los-bronces/','El Mostrador. Visita del ministro de Minería a Los Bronces','26 de diciembre de 2026. Se leyó un resumen.'),
+'acl':('https://snifa.sma.gob.cl/General/Descargar/2070700009420','SMA. Rechaza la solicitud de aclaración de la Res. Ex. N°3473','23 de diciembre de 2026, 10 páginas.'),
+'c24':('https://snifa.sma.gob.cl/General/Descargar/2071300009426','Anglo American Sur. Carta que complementa la del 21 de diciembre','24 de diciembre de 2026, 8 páginas. Datos al 23 de diciembre.'),
+'r09':('https://snifa.sma.gob.cl/General/Descargar/2073300009422','SMA. Res. Ex. N°3509, Aguas Cordillera como parte interesada','23 de diciembre de 2026, 7 páginas. Resume la solicitud de la sanitaria, del 16 de diciembre.'),
 'res':('https://snifa.sma.gob.cl/General/Descargar/2061200101770','SMA. Medidas provisionales, Res. Ex. N°3473','19 de diciembre de 2026.'),
 'sng':('https://www.sernageomin.cl/con-equipos-permanentes-en-los-bronces-ministerio-de-mineria-y-sernageomin-dan-plazo-hasta-el-22-de-diciembre-para-cumplir-medidas/','Sernageomin. Resumen de fiscalizaciones y exigencias','19 de diciembre de 2026.'),
 'cap':('https://snifa.sma.gob.cl/General/Descargar/2071100009409','Anglo American Sur. Carta a la SMA sobre capacidad de almacenamiento','21 de diciembre de 2026.'),
@@ -69,7 +85,7 @@ def chip(m):
     if s in('FUENTES','GLOSARIO','SCENE'): return m.group(0)
     if s[0]=='#': return 'F%d'%no(s[1:])
     f,pg,k=s.split(':'); n=no(f); lbl=pg.replace(',',', ')
-    return f'<a class="r" href="#f{n}" data-k="{KN[k]}" data-p="{lbl}" aria-label="Fuente {n}, {KN[k].lower()}{", página "+lbl if pg else ""}">[{n}]</a>'
+    return f'<a class="r" href="#f{n}" data-k="{KN[k]}" data-p="{lbl}" aria-label="Fuente {n}, {KN[k].lower()}{(", minuto "+pg[4:] if pg.startswith("min") else ", página "+lbl) if pg else ""}">[{n}]</a>'
 # Términos: patrón, definición y alcance. a: cada sección y episodio. s: cada sección. p: una vez en la página
 TERMS={
 'PLS':(r'PLS','Líquido ácido que escurre del botadero, con cobre, manganeso y otros metales disueltos. La sigla viene de pregnant leach solution.','a'),
