@@ -2,7 +2,7 @@
 
 ## 26 de diciembre de 2026
 
-Agrega los hechos del 26 de diciembre: la apertura de las bocatomas, el fin de la restricción a las lechugas, la solicitud para extender la detención y 0,601 mg/L de manganeso en San Enrique. Suma tres documentos de la SMA y de la empresa, y las vocerías del gobierno. Agrega la sección Novedades. El gráfico de ocupación ahora muestra la evolución y compara a la empresa con el gobierno.
+Agrega los hechos del 26 de diciembre: la detención de la mina se extiende hasta el 15 de enero, se abren las bocatomas, termina la restricción a las lechugas y San Enrique baja a 0,601 mg/L de manganeso. Suma documentos del Segundo Tribunal Ambiental, de la SMA y de la empresa, y las vocerías del gobierno. Agrega la sección Novedades. El gráfico de ocupación ahora muestra la evolución y compara a la empresa con el gobierno.
 
 ## 25 de diciembre de 2026, 21:50
 

@@ -90,5 +90,26 @@
  "voceria_ultima": "ZDoZjL7_Hf0",
  "reporte_diario_empresa_ultimo": "2026-12-23",
  "canales_ultimo_valor": "2026-12-23",
- "olivares_datos_hasta": "2026-12-24"
+ "olivares_datos_hasta": "2026-12-24",
+ "tribunal": {
+  "S-87-2026": [
+   "409600",
+   "445537"
+  ],
+  "D-100-2026": [
+   "445471",
+   "445498"
+  ]
+ },
+ "tribunal_sin_leer": {
+  "S-87-2026": [
+   "409603, tercero, 26 de diciembre",
+   "445103, autorización inicial, 21 de diciembre"
+  ],
+  "D-100-2026": [
+   "escritos de las partes del 21 al 24 de diciembre"
+  ]
+ },
+ "anglo_ultimo_comunicado": "2026-12-26a",
+ "sernageomin_ultima_noticia": "clausura temporal, 23 de diciembre"
 }
